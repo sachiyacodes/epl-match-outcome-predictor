@@ -1,13 +1,7 @@
 version: 2
 updates:
-  - package-ecosystem: pip
-    directory: "/"
-    schedule:
-      interval: weekly
-    open-pull-requests-limit: 1
-    groups:
-      reviewed-updates:
-        patterns: ["*"]
+  # No pip updates: the saved experiment is sealed to exact package versions, and
+  # `python -m epl.restore_model` stops with an error if any of them change.
   - package-ecosystem: npm
     directory: "/frontend"
     schedule:
